@@ -5,3 +5,8 @@ temp_segments/
 outputs/
 
 uv.lock
+
+*.mp4
+*.mp3
+.DS_Store
+__pycache__/
